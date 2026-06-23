@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunkisala Mythili | Software Engineer & Full Stack Web Developer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Sunkisala Mythili - Software Engineer, Full Stack Web Developer, Java Developer, and AWS Certified Cloud Practitioner. Explore projects, certifications, and technical skills.">
+  <meta name="keywords" content="Sunkisala Mythili, Software Engineer, Full Stack Developer, Java Developer, AWS Certified, VRSEC, Computer Science Student, India Developer">
+  <meta name="author" content="Sunkisala Mythili">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for developer brands -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark-custom text-light-custom">
+
+  <!-- Background Decorative Aurora Gradients -->
+  <div class="aurora-container">
+    <div class="aurora aurora-purple"></div>
+    <div class="aurora aurora-blue"></div>
+    <div class="aurora aurora-cyan"></div>
+  </div>
+
+  <!-- Interactive Particles Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </div>
+
+  <!-- Floating Glassmorphic Header/Navbar -->
+  <header class="header-navbar">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#hero">
+          <span class="logo-accent">&lt;</span>
+          <span class="logo-text">Mythili.dev</span>
+          <span class="logo-accent">&gt;</span>
+        </a>
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon top-bar"></span>
+          <span class="toggler-icon middle-bar"></span>
+          <span class="toggler-icon bottom-bar"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero" id="nav-link-hero">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" id="nav-link-about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education" id="nav-link-education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills" id="nav-link-skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects" id="nav-link-projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#certifications" id="nav-link-certifications">Certifications</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#hackathons" id="nav-link-hackathons">Hackathons</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" id="nav-link-contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="hero-section min-vh-100 d-flex align-items-center position-relative">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <!-- Hero Text -->
+          <div class="col-lg-7 text-start animate-fade-in-up">
+            <div class="status-pill d-inline-flex align-items-center mb-4">
+              <span class="status-pulse-dot"></span>
+              <span class="status-text">Seeking Software Developer Internships & Full-Time Roles</span>
+            </div>
+            
+            <h1 class="hero-title mb-2">
+              Sunkisala Mythili
+            </h1>
+            
+            <div class="hero-role-wrapper mb-4">
+              <span class="role-static">I am a </span>
+              <span class="role-text-animated" id="typedRoles">Software Engineer</span><span class="typed-cursor">|</span>
+            </div>
+            
+            <p class="hero-description text-muted mb-5">
+              4th-year Computer Science Engineering student specialized in building high-performance Java applications, full-stack architectures, and cloud deployments on AWS. Dedicated to solving complex algorithmic challenges.
+            </p>
+            
+            <div class="hero-actions d-flex flex-wrap gap-3 mb-5">
+              <a href="#contact" class="btn btn-premium-primary" id="btn-contact-hero">
+                <i class="fa-solid fa-paper-plane me-2"></i>Contact Me
+              </a>
+              <a href="assets/resume/Sunkisala_Mythili.pdf" class="btn btn-premium-secondary" id="btn-resume-download" download="Sunkisala_Mythili_Resume.pdf">
+                <i class="fa-solid fa-cloud-arrow-down me-2"></i>Download Resume
+              </a>
+            </div>
+            
+            <!-- Quick Profiles -->
+            <div class="hero-socials d-flex align-items-center gap-4">
+              <span class="text-uppercase text-tracking text-muted fs-7">Connect:</span>
+              <div class="social-links-grid d-flex gap-3">
+                <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="social-icon-btn github" id="social-github-hero" title="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/sunkisala-mythili-8579592a3" target="_blank" rel="noopener noreferrer" class="social-icon-btn linkedin" id="social-linkedin-hero" title="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.geeksforgeeks.org/user/sunkisalamyw4vl" target="_blank" rel="noopener noreferrer" class="social-icon-btn geeksforgeeks" id="social-gfg-hero" title="GeeksforGeeks">
+                  <i class="fa-solid fa-code"></i>
+                </a>
+                <a href="mailto:sunkisalamythili2379@gmail.com" class="social-icon-btn email" id="social-email-hero" title="Email">
+                  <i class="fa-regular fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Hero Stats Cards / Graphic -->
+          <div class="col-lg-5 position-relative animate-fade-in-right">
+            <div class="interactive-glow-card-wrapper">
+              <div class="glow-card-bg"></div>
+              
+              <!-- Profile Picture Widget -->
+              <div class="hero-profile-container mb-4">
+                <div class="profile-image-glow-wrapper">
+                  <img src="assets/images/profile.jpeg" alt="Sunkisala Mythili" class="hero-profile-img" onerror="this.style.display='none'; document.getElementById('profile-fallback').style.display='flex';">
+                  <div id="profile-fallback" class="profile-avatar-fallback" style="display: none;">
+                    <span>SM</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="glass-card p-4 hero-stats-card">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <span class="badge badge-accent">Highlights</span>
+                  <div class="terminal-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                  </div>
+                </div>
+                
+                <!-- Stat Item 1 -->
+                <div class="stat-item d-flex align-items-center mb-4 p-3 rounded glass-card-item">
+                  <div class="stat-icon-wrapper purple">
+                    <i class="fa-solid fa-laptop-code"></i>
+                  </div>
+                  <div class="ms-3">
+                    <h3 class="stat-number mb-0" data-target="100">100+</h3>
+                    <p class="stat-label text-muted mb-0">DSA Problems Solved</p>
+                  </div>
+                </div>
+                
+                <!-- Stat Item 2 -->
+                <div class="stat-item d-flex align-items-center mb-4 p-3 rounded glass-card-item">
+                  <div class="stat-icon-wrapper cyan">
+                    <i class="fa-brands fa-aws"></i>
+                  </div>
+                  <div class="ms-3">
+                    <h3 class="stat-number mb-0">Certified</h3>
+                    <p class="stat-label text-muted mb-0">AWS Cloud Practitioner</p>
+                  </div>
+                </div>
+                
+                <!-- Stat Item 3 -->
+                <div class="stat-item d-flex align-items-center p-3 rounded glass-card-item">
+                  <div class="stat-icon-wrapper pink">
+                    <i class="fa-solid fa-trophy"></i>
+                  </div>
+                  <div class="ms-3">
+                    <h3 class="stat-number mb-0">National</h3>
+                    <p class="stat-label text-muted mb-0">Hackathon Participant</p>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Section Divider/Scroll indicator -->
+      <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+        <span class="arrows">
+          <span></span>
+          <span></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- SECTION 2: ABOUT -->
+    <section id="about" class="about-section py-100 position-relative">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center text-lg-start">
+          <span class="section-subtitle">Biography</span>
+          <h2 class="section-title">My Professional Journey</h2>
+          <div class="section-title-bar"></div>
+        </div>
+        
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="about-story-card glass-card p-4 p-md-5">
+              <h3 class="story-title mb-4">Building logic with a passion for innovation</h3>
+              <p class="about-paragraph mb-3">
+                Hello! I am Sunkisala Mythili, currently pursuing my 4th year B.Tech in Computer Science Engineering at <span class="highlight-text">Velagapudi Ramakrishna Siddhartha Engineering College</span>. My journey into technology started with curiosity about how large scalable systems operate behind the scenes.
+              </p>
+              <p class="about-paragraph mb-3">
+                Over the past few years, I have established a robust foundation in <span class="highlight-text">Java Development</span>, building full-stack applications, and implementing database architectures. My coding philosophy revolves around solid <span class="highlight-text">Data Structures &amp; Algorithms (DSA)</span> and writing clean, object-oriented code.
+              </p>
+              <p class="about-paragraph mb-4">
+                Additionally, my certification as an <span class="highlight-text">AWS Certified Cloud Practitioner</span> reflects my capability to build, deploy, and scale cloud applications. I thrive in challenging hackathons and collaborative settings where real-world problems demand rapid technical solutions.
+              </p>
+              <div class="about-meta-grid row g-3">
+                <div class="col-6 col-sm-4">
+                  <div class="meta-item">
+                    <span class="meta-title">Location</span>
+                    <span class="meta-val">Andhra Pradesh, India</span>
+                  </div>
+                </div>
+                <div class="col-6 col-sm-4">
+                  <div class="meta-item">
+                    <span class="meta-title">Education</span>
+                    <span class="meta-val">B.Tech CSE (VRSEC)</span>
+                  </div>
+                </div>
+                <div class="col-6 col-sm-4">
+                  <div class="meta-item">
+                    <span class="meta-title">GPA</span>
+                    <span class="meta-val">8.23 / 10</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <div class="about-interactive-visual position-relative">
+              <div class="aurora aurora-visual"></div>
+              <div class="tech-stack-spinning-globe">
+                <!-- Outer Ring -->
+                <div class="globe-ring outer">
+                  <div class="globe-icon icon-java" title="Java"><i class="fa-brands fa-java"></i></div>
+                  <div class="globe-icon icon-python" title="Python"><i class="fa-brands fa-python"></i></div>
+                  <div class="globe-icon icon-aws" title="AWS"><i class="fa-brands fa-aws"></i></div>
+                </div>
+                <!-- Inner Ring -->
+                <div class="globe-ring inner">
+                  <div class="globe-icon icon-js" title="JavaScript"><i class="fa-brands fa-js"></i></div>
+                  <div class="globe-icon icon-db" title="Databases"><i class="fa-solid fa-database"></i></div>
+                </div>
+                <!-- Core Hub -->
+                <div class="globe-core glass-card">
+                  <span class="core-accent">&lt;/&gt;</span>
+                  <span class="core-text">Core</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: EDUCATION JOURNEY -->
+    <section id="education" class="education-section py-100 bg-black-opacity">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Academic Timeline</span>
+          <h2 class="section-title">Education Journey</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <div class="timeline-container position-relative">
+          <div class="timeline-line"></div>
+          
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item left-item position-relative mb-3 scroll-reveal">
+            <div class="timeline-dot-wrapper">
+              <div class="timeline-dot glow-purple d-flex align-items-center justify-content-center">
+                <i class="fa-solid fa-graduation-cap" style="font-size: 0.8rem; color: var(--accent-purple);"></i>
+              </div>
+            </div>
+            <div class="timeline-content-wrapper">
+              <div class="glass-card p-3 timeline-card border-left-glow">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                  <h4 class="school-name mb-0">B.Tech Computer Science and Engineering</h4>
+                  <span class="timeline-period badge bg-purple-glow">2023 - 2027</span>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-3 mb-2">
+                  <span class="college-name text-accent-color mb-0">Velagapudi Ramakrishna Siddhartha Engineering College</span>
+                  <span class="badge bg-purple-glow score-badge"><i class="fa-solid fa-chart-simple me-1"></i> GPA: 8.23 / 10</span>
+                </div>
+                <p class="timeline-desc text-muted mb-0">
+                  Specializing in Core Computing Concepts. Actively engaged in coding contests, cloud computing architectures, and software design principles.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item right-item position-relative mb-3 scroll-reveal">
+            <div class="timeline-dot-wrapper">
+              <div class="timeline-dot glow-cyan d-flex align-items-center justify-content-center">
+                <i class="fa-solid fa-book-open" style="font-size: 0.8rem; color: var(--accent-cyan);"></i>
+              </div>
+            </div>
+            <div class="timeline-content-wrapper">
+              <div class="glass-card p-3 timeline-card border-left-glow-cyan">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                  <h4 class="school-name mb-0">Intermediate (MPC)</h4>
+                  <span class="timeline-period badge bg-cyan-glow">2021 - 2023</span>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-3 mb-2">
+                  <span class="college-name text-accent-color mb-0">Vijetha Junior College</span>
+                  <span class="badge bg-cyan-glow score-badge"><i class="fa-solid fa-chart-line me-1"></i> Score: 96.6 %</span>
+                </div>
+                <p class="timeline-desc text-muted mb-0">
+                  Rigorous focus on Mathematics, Physics, and Chemistry. Developed strong analytical, problem-solving, and logic-building fundamentals.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item left-item position-relative mb-0 scroll-reveal">
+            <div class="timeline-dot-wrapper">
+              <div class="timeline-dot glow-pink d-flex align-items-center justify-content-center">
+                <i class="fa-solid fa-school" style="font-size: 0.8rem; color: var(--accent-pink);"></i>
+              </div>
+            </div>
+            <div class="timeline-content-wrapper">
+              <div class="glass-card p-3 timeline-card border-left-glow-pink">
+                <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                  <h4 class="school-name mb-0">SSC</h4>
+                  <span class="timeline-period badge bg-pink-glow">2020 - 2021</span>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-3 mb-2">
+                  <span class="college-name text-accent-color mb-0">Z.P High School, H.M Padu</span>
+                  <span class="badge bg-pink-glow score-badge"><i class="fa-solid fa-award me-1"></i> GPA: 9.7 GPA</span>
+                </div>
+                <p class="timeline-desc text-muted mb-0">
+                  Acquired key foundational milestones in mathematics, science, and public presentation. Graduated at the top tier of the cohort.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SKILLS ECOSYSTEM -->
+    <section id="skills" class="skills-section py-100 position-relative">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Skills Inventory</span>
+          <h2 class="section-title">Technical Ecosystem</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <!-- Filter Tabs -->
+        <div class="skills-filter-container d-flex flex-wrap justify-content-center gap-2 mb-5">
+          <button class="btn btn-filter active" data-filter="all">All Skills</button>
+          <button class="btn btn-filter" data-filter="programming">Languages</button>
+          <button class="btn btn-filter" data-filter="frontend">Frontend</button>
+          <button class="btn btn-filter" data-filter="database">Databases</button>
+          <button class="btn btn-filter" data-filter="cloud">Cloud (AWS)</button>
+          <button class="btn btn-filter" data-filter="tools">Developer Tools</button>
+          <button class="btn btn-filter" data-filter="core">CS Core</button>
+        </div>
+        
+        <!-- Skills Grid -->
+        <div class="row g-4 skills-grid" id="skillsGrid">
+          
+          <!-- Category: Programming -->
+          <div class="col-md-6 col-lg-4 skill-card-wrapper" data-category="programming">
+            <div class="glass-card skill-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="skill-icon-outer purple">
+                    <i class="fa-solid fa-code"></i>
+                  </div>
+                  <span class="badge badge-skill-lvl">Languages</span>
+                </div>
+                <h5 class="skill-name mb-2 text-start text-white">Programming Languages</h5>
+                <p class="text-muted fs-7 text-start mb-4">Core languages used for building system logic, processing data architectures, and back-end integration.</p>
+              </div>
+              <div class="tech-tags-list d-flex flex-wrap gap-2 mt-auto justify-content-start">
+                <span class="badge badge-tech"><i class="fa-brands fa-java text-danger me-1"></i> Java</span>
+                <span class="badge badge-tech"><i class="fa-brands fa-python text-warning me-1"></i> Python</span>
+                <span class="badge badge-tech"><span class="custom-c-icon text-primary me-1" style="font-size:0.75rem; font-weight:800;">C</span> C</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Category: Frontend -->
+          <div class="col-md-6 col-lg-4 skill-card-wrapper" data-category="frontend">
+            <div class="glass-card skill-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="skill-icon-outer cyan">
+                    <i class="fa-solid fa-laptop-code"></i>
+                  </div>
+                  <span class="badge badge-skill-lvl">Client Side</span>
+                </div>
+                <h5 class="skill-name mb-2 text-start text-white">Frontend Development</h5>
+                <p class="text-muted fs-7 text-start mb-4">Designing responsive, user-centric, and high-performance interfaces and client interfaces.</p>
+              </div>
+              <div class="tech-tags-list d-flex flex-wrap gap-2 mt-auto justify-content-start">
+                <span class="badge badge-tech"><i class="fa-brands fa-html5 text-danger me-1"></i> HTML5</span>
+                <span class="badge badge-tech"><i class="fa-brands fa-css3-alt text-primary me-1"></i> CSS3</span>
+                <span class="badge badge-tech"><i class="fa-brands fa-js text-warning me-1"></i> JavaScript</span>
+                <span class="badge badge-tech"><i class="fa-brands fa-bootstrap text-purple me-1"></i> Bootstrap</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Category: Database -->
+          <div class="col-md-6 col-lg-4 skill-card-wrapper" data-category="database">
+            <div class="glass-card skill-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="skill-icon-outer pink">
+                    <i class="fa-solid fa-database"></i>
+                  </div>
+                  <span class="badge badge-skill-lvl">Persistence</span>
+                </div>
+                <h5 class="skill-name mb-2 text-start text-white">Database Technologies</h5>
+                <p class="text-muted fs-7 text-start mb-4">Relational databases, transaction pipelines, queries optimization, and schema mapping.</p>
+              </div>
+              <div class="tech-tags-list d-flex flex-wrap gap-2 mt-auto justify-content-start">
+                <span class="badge badge-tech"><i class="fa-solid fa-server text-info me-1"></i> SQL</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-database text-warning me-1"></i> MySQL</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Category: Cloud -->
+          <div class="col-md-6 col-lg-4 skill-card-wrapper" data-category="cloud">
+            <div class="glass-card skill-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="skill-icon-outer orange">
+                    <i class="fa-brands fa-aws"></i>
+                  </div>
+                  <span class="badge badge-skill-lvl">AWS Certified</span>
+                </div>
+                <h5 class="skill-name mb-2 text-start text-white">Cloud Services &amp; AWS</h5>
+                <p class="text-muted fs-7 text-start mb-4">Deploying, scaling, and configuring infrastructure setups safely inside AWS environments.</p>
+              </div>
+              <div class="tech-tags-list d-flex flex-wrap gap-2 mt-auto justify-content-start">
+                <span class="badge badge-tech"><i class="fa-solid fa-server text-light me-1"></i> AWS EC2</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-box-open text-warning me-1"></i> AWS S3</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-shield-halved text-danger me-1"></i> AWS IAM</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Category: Tools -->
+          <div class="col-md-6 col-lg-4 skill-card-wrapper" data-category="tools">
+            <div class="glass-card skill-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="skill-icon-outer green">
+                    <i class="fa-solid fa-toolbox"></i>
+                  </div>
+                  <span class="badge badge-skill-lvl">Workflow</span>
+                </div>
+                <h5 class="skill-name mb-2 text-start text-white">Developer Tools</h5>
+                <p class="text-muted fs-7 text-start mb-4">Code repositories hosting platforms, sandbox setups, and coding IDE environments.</p>
+              </div>
+              <div class="tech-tags-list d-flex flex-wrap gap-2 mt-auto justify-content-start">
+                <span class="badge badge-tech"><i class="fa-brands fa-git-alt text-danger me-1"></i> Git</span>
+                <span class="badge badge-tech"><i class="fa-brands fa-github text-light me-1"></i> GitHub</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-code text-primary me-1"></i> VS Code</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-brain text-warning me-1"></i> Google Colab</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Category: CS Core -->
+          <div class="col-md-6 col-lg-4 skill-card-wrapper" data-category="core">
+            <div class="glass-card skill-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="skill-icon-outer light-blue">
+                    <i class="fa-solid fa-brain"></i>
+                  </div>
+                  <span class="badge badge-skill-lvl">Fundamentals</span>
+                </div>
+                <h5 class="skill-name mb-2 text-start text-white">CS Fundamentals</h5>
+                <p class="text-muted fs-7 text-start mb-4">Core principles of systems software, logic architecture, OOP patterns, and data engineering.</p>
+              </div>
+              <div class="tech-tags-list d-flex flex-wrap gap-2 mt-auto justify-content-start">
+                <span class="badge badge-tech"><i class="fa-solid fa-sitemap text-primary me-1"></i> Data Structures</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-gears text-info me-1"></i> Algorithms</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-lightbulb text-warning me-1"></i> OOP</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-diagram-project text-success me-1"></i> Software Engineering</span>
+                <span class="badge badge-tech"><i class="fa-solid fa-brain text-info me-1"></i> Problem Solving</span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FEATURED PROJECTS -->
+    <section id="projects" class="projects-section py-100 bg-black-opacity">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Portfolio Showpieces</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <div class="row g-4">
+          
+          <!-- Project 1: StuBot -->
+          <div class="col-lg-6 scroll-reveal">
+            <div class="project-card glass-card h-100 d-flex flex-column justify-content-between">
+              <div class="project-visual-preview stubot-preview p-3 mb-0">
+                <!-- Mini Calendar and task planner dashboard widget -->
+                <div class="dashboard-header d-flex justify-content-between align-items-center mb-2">
+                  <span class="dashboard-title"><i class="fa-regular fa-calendar-check me-1 text-purple"></i> StuBot Planner</span>
+                  <span class="badge bg-purple-glow fs-8">Active Study Session</span>
+                </div>
+                <div class="row g-2">
+                  <!-- Mini Calendar Day Grid -->
+                  <div class="col-6">
+                    <div class="calendar-widget p-2 rounded">
+                      <div class="calendar-header fs-8 mb-1">June 2026</div>
+                      <div class="calendar-days-row d-flex justify-content-between">
+                        <span class="day-num text-muted">21</span>
+                        <span class="day-num text-muted">22</span>
+                        <span class="day-num active-day text-white">23</span>
+                        <span class="day-num text-muted">24</span>
+                        <span class="day-num text-muted">25</span>
+                      </div>
+                      <div class="upcoming-alert mt-1 fs-9 text-accent-color">
+                        <i class="fa-regular fa-clock me-1"></i> 14:00 - Data Structures
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Mini Task list -->
+                  <div class="col-6">
+                    <div class="tasks-widget p-2 rounded">
+                      <div class="task-item-mini checked d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-circle-check text-success me-1"></i>
+                        <span class="task-text text-muted">Revise OOP Concepts</span>
+                      </div>
+                      <div class="task-item-mini d-flex align-items-center mb-1">
+                        <i class="fa-regular fa-circle text-purple me-1"></i>
+                        <span class="task-text text-white">AWS Prep Test</span>
+                      </div>
+                      <div class="task-item-mini d-flex align-items-center">
+                        <i class="fa-regular fa-circle text-purple me-1"></i>
+                        <span class="task-text text-white">Code GFG (1 Problem)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card-header p-4 pt-3">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="project-type-tag">Productivity &amp; AI</div>
+                  <div class="project-links">
+                    <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                  </div>
+                </div>
+                <h4 class="project-title mb-2">StuBot – Ultimate Study Planner</h4>
+                <p class="project-description text-muted">
+                  An AI-powered student productivity ecosystem designed to automate personal schedule management, track exams, recommend study times, and streamline complex academic planning. Implements logic-based smart recommendations.
+                </p>
+              </div>
+              
+              <div class="project-card-footer p-4 pt-0 mt-auto">
+                <div class="tech-tags-list d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">JavaScript</span>
+                  <span class="badge badge-tech">Firebase</span>
+                  <span class="badge badge-tech">AI Concepts</span>
+                </div>
+                <div class="project-meta text-muted fs-7">
+                  <i class="fa-solid fa-code-commit me-1"></i> Core logic: Javascript Scheduler engine &amp; Firebase Realtime DB
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 2: Medical Waste Detection System -->
+          <div class="col-lg-6 scroll-reveal">
+            <div class="project-card glass-card h-100 d-flex flex-column justify-content-between">
+              <div class="project-visual-preview medical-waste-preview p-3 mb-0">
+                <!-- AI camera feed and warning alert simulator -->
+                <div class="dashboard-header d-flex justify-content-between align-items-center mb-2">
+                  <span class="dashboard-title"><i class="fa-solid fa-video me-1 text-danger"></i> AI Monitoring - Camera 04</span>
+                  <span class="badge bg-danger-glow pulse-badge fs-8"><i class="fa-solid fa-record-vinyl text-danger me-1"></i> LIVE FEED</span>
+                </div>
+                <div class="camera-feed-container position-relative rounded overflow-hidden mb-2">
+                  <div class="mock-video-frame d-flex align-items-center justify-content-center">
+                    <i class="fa-solid fa-prescription-bottle-medical text-danger fa-2x animate-pulse"></i>
+                    <div class="bounding-box-yolo">
+                      <span class="box-label">Hazard: Bio-waste (98%)</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="alert-banner-mini d-flex align-items-center justify-content-between p-2 rounded">
+                  <span class="alert-text text-danger"><i class="fa-solid fa-triangle-exclamation me-1"></i> Alert: Anomaly Detected</span>
+                  <span class="alert-action fs-9 text-uppercase text-tracking">Resolve</span>
+                </div>
+              </div>
+
+              <div class="project-card-header p-4 pt-3">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="project-type-tag">Computer Vision &amp; AI</div>
+                  <div class="project-links">
+                    <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                  </div>
+                </div>
+                <h4 class="project-title mb-2">Medical Waste Detection System</h4>
+                <p class="project-description text-muted">
+                  AI-driven computer vision application engineered to detect and categorize hazardous medical waste in healthcare environments in real-time. Boosts sanitization safety compliance by automatically identifying disposal anomalies.
+                </p>
+              </div>
+              
+              <div class="project-card-footer p-4 pt-0 mt-auto">
+                <div class="tech-tags-list d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge badge-tech">Python</span>
+                  <span class="badge badge-tech">YOLO</span>
+                  <span class="badge badge-tech">OpenCV</span>
+                  <span class="badge badge-tech">TensorFlow</span>
+                </div>
+                <div class="project-meta text-muted fs-7">
+                  <i class="fa-solid fa-code-commit me-1"></i> Powered by YOLO custom model for automated object bounding
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 3: Online Food Ordering System -->
+          <div class="col-lg-6 scroll-reveal">
+            <div class="project-card glass-card h-100 d-flex flex-column justify-content-between">
+              <div class="project-visual-preview food-ordering-preview p-3 mb-0">
+                <div class="dashboard-header d-flex justify-content-between align-items-center mb-2">
+                  <span class="dashboard-title"><i class="fa-solid fa-utensils me-1 text-warning"></i> Order Dispatch</span>
+                  <span class="badge bg-warning-glow fs-8">Order #2379</span>
+                </div>
+                <div class="row g-2 align-items-center">
+                  <!-- Mini Receipt -->
+                  <div class="col-6">
+                    <div class="receipt-widget p-2 rounded">
+                      <div class="receipt-item fs-9 d-flex justify-content-between mb-1">
+                        <span class="text-muted">1x Pizza</span>
+                        <span class="text-white">$12.99</span>
+                      </div>
+                      <div class="receipt-item fs-9 d-flex justify-content-between mb-1">
+                        <span class="text-muted">1x Burger</span>
+                        <span class="text-white">$8.99</span>
+                      </div>
+                      <div class="receipt-item fs-9 d-flex justify-content-between border-top border-secondary pt-1 mt-1 font-weight-bold">
+                        <span class="text-muted">Total</span>
+                        <span class="text-warning">$21.98</span>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Delivery Tracker Timeline -->
+                  <div class="col-6">
+                    <div class="delivery-tracker p-2 rounded">
+                      <div class="tracker-step completed d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-circle-check text-success me-2 fs-8"></i>
+                        <span class="step-label text-muted">Confirmed</span>
+                      </div>
+                      <div class="tracker-step active d-flex align-items-center mb-1">
+                        <i class="fa-solid fa-spinner fa-spin text-warning me-2 fs-8"></i>
+                        <span class="step-label text-white">Preparing</span>
+                      </div>
+                      <div class="tracker-step d-flex align-items-center">
+                        <i class="fa-regular fa-circle text-muted me-2 fs-8"></i>
+                        <span class="step-label text-muted">Delivering</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card-header p-4 pt-3">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="project-type-tag">Enterprise Software</div>
+                  <div class="project-links">
+                    <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                  </div>
+                </div>
+                <h4 class="project-title mb-2">Online Food Ordering System</h4>
+                <p class="project-description text-muted">
+                  A high-concurrency database-driven food ordering and restaurant management backend. Supports modular transaction pipelines, active menu filters, dynamic cart states, and persistent user order histories.
+                </p>
+              </div>
+              
+              <div class="project-card-footer p-4 pt-0 mt-auto">
+                <div class="tech-tags-list d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge badge-tech">Java</span>
+                  <span class="badge badge-tech">Swing / JSP</span>
+                  <span class="badge badge-tech">JDBC</span>
+                  <span class="badge badge-tech">MySQL</span>
+                </div>
+                <div class="project-meta text-muted fs-7">
+                  <i class="fa-solid fa-code-commit me-1"></i> OOP structured application with optimized SQL indexing for queries
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 4: Weather Forecast Web App -->
+          <div class="col-lg-6 scroll-reveal">
+            <div class="project-card glass-card h-100 d-flex flex-column justify-content-between">
+              <div class="project-visual-preview weather-preview p-3 mb-0">
+                <div class="dashboard-header d-flex justify-content-between align-items-center mb-2">
+                  <span class="dashboard-title"><i class="fa-solid fa-cloud-sun me-1 text-cyan"></i> Weather Radar</span>
+                  <span class="badge bg-cyan-glow fs-8">Vijayawada, IN</span>
+                </div>
+                <div class="row g-2">
+                  <!-- Main weather panel -->
+                  <div class="col-6">
+                    <div class="weather-now p-2 rounded d-flex align-items-center justify-content-between">
+                      <div class="weather-temp-main">
+                        <h4 class="temp-text mb-0">28°C</h4>
+                        <span class="weather-condition-desc text-muted fs-9">Scattered Clouds</span>
+                      </div>
+                      <div class="weather-icon-main">
+                        <i class="fa-solid fa-cloud-sun-rain text-cyan fa-2x animate-bounce"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Weather stats details -->
+                  <div class="col-6">
+                    <div class="weather-details p-2 rounded fs-9">
+                      <div class="detail-row d-flex justify-content-between mb-1">
+                        <span class="text-muted">Humidity:</span>
+                        <span class="text-white">78%</span>
+                      </div>
+                      <div class="detail-row d-flex justify-content-between mb-1">
+                        <span class="text-muted">Wind:</span>
+                        <span class="text-white">12 km/h</span>
+                      </div>
+                      <div class="detail-row d-flex justify-content-between">
+                        <span class="text-muted">UV Index:</span>
+                        <span class="text-white">3 (Low)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card-header p-4 pt-3">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="project-type-tag">Web Application</div>
+                  <div class="project-links">
+                    <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                  </div>
+                </div>
+                <h4 class="project-title mb-2">Weather Forecast Web App</h4>
+                <p class="project-description text-muted">
+                  Interactive modern web application integrating third-party APIs to deliver real-time atmospheric updates, dynamic weather condition animations, and a detailed 5-day predictive forecast layout.
+                </p>
+              </div>
+              
+              <div class="project-card-footer p-4 pt-0 mt-auto">
+                <div class="tech-tags-list d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">JavaScript</span>
+                  <span class="badge badge-tech">OpenWeather API</span>
+                </div>
+                <div class="project-meta text-muted fs-7">
+                  <i class="fa-solid fa-code-commit me-1"></i> RESTful API integration with dynamic UI rendering on weather state
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CERTIFICATIONS -->
+    <section id="certifications" class="certifications-section py-100 position-relative">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Credentials</span>
+          <h2 class="section-title">Professional Certifications</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <div class="row g-4 justify-content-center">
+          <!-- AWS Certification -->
+          <div class="col-md-6 col-lg-4 scroll-reveal">
+            <div class="cert-card glass-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-between">
+              <div class="cert-icon-wrapper gold mb-3">
+                <i class="fa-brands fa-aws"></i>
+              </div>
+              <h5 class="cert-title mb-2">AWS Certified Cloud Practitioner</h5>
+              <p class="cert-org text-muted mb-3">Amazon Web Services</p>
+              <div class="cert-verification mt-auto">
+                <span class="badge badge-verification"><i class="fa-solid fa-circle-check me-1"></i> Credential Verified</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Cisco Cisco Certifications -->
+          <div class="col-md-6 col-lg-4 scroll-reveal">
+            <div class="cert-card glass-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-between">
+              <div class="cert-icon-wrapper blue mb-3">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <h5 class="cert-title mb-2">Cisco Certifications Bundle</h5>
+              <p class="cert-org text-muted mb-2">Cisco Networking Academy</p>
+              <div class="cisco-subtags d-flex flex-wrap justify-content-center gap-1 mb-3">
+                <span class="badge badge-cisco-sub">Python</span>
+                <span class="badge badge-cisco-sub">C</span>
+                <span class="badge badge-cisco-sub">Cybersecurity</span>
+                <span class="badge badge-cisco-sub">Linux</span>
+                <span class="badge badge-cisco-sub">CCNA</span>
+              </div>
+              <div class="cert-verification mt-auto">
+                <span class="badge badge-verification"><i class="fa-solid fa-circle-check me-1"></i> Credential Verified</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- NPTEL -->
+          <div class="col-md-6 col-lg-4 scroll-reveal">
+            <div class="cert-card glass-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-between">
+              <div class="cert-icon-wrapper green mb-3">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h5 class="cert-title mb-2">NPTEL Specialized Certifications</h5>
+              <p class="cert-org text-muted mb-2">National Programme on Technology Enhanced Learning</p>
+              <div class="cisco-subtags d-flex flex-wrap justify-content-center gap-1 mb-3">
+                <span class="badge badge-cisco-sub">Social Networks</span>
+                <span class="badge badge-cisco-sub">Privacy &amp; Social Media</span>
+              </div>
+              <div class="cert-verification mt-auto">
+                <span class="badge badge-verification"><i class="fa-solid fa-circle-check me-1"></i> Credential Verified</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- UiPath -->
+          <div class="col-md-6 col-lg-4 scroll-reveal">
+            <div class="cert-card glass-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-between">
+              <div class="cert-icon-wrapper pink mb-3">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <h5 class="cert-title mb-2">UiPath Automation Explorer</h5>
+              <p class="cert-org text-muted mb-3">UiPath Academic Alliance</p>
+              <div class="cert-verification mt-auto">
+                <span class="badge badge-verification"><i class="fa-solid fa-circle-check me-1"></i> Credential Verified</span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: HACKATHONS -->
+    <section id="hackathons" class="hackathons-section py-100 bg-black-opacity">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Collaborations</span>
+          <h2 class="section-title">Hackathons &amp; Contests</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <div class="row g-4">
+          <!-- Hackathon 1 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="hackathon-card glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="hackathon-icon-box pink"><i class="fa-solid fa-gears"></i></div>
+                  <span class="hackathon-badge font-monospace">UiPath</span>
+                </div>
+                <h5 class="hackathon-name">UiPath Hackabot</h5>
+                <p class="hackathon-desc text-muted fs-7 mt-2 mb-0">
+                  Developed automated workflows and software bots to streamline repetitive administrative tasks, boosting processing speeds.
+                </p>
+              </div>
+              <div class="hackathon-status mt-3 pt-3 border-top border-secondary-subtle text-muted fs-7">
+                <i class="fa-regular fa-calendar me-1"></i> Active Competitor
+              </div>
+            </div>
+          </div>
+          
+          <!-- Hackathon 2 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="hackathon-card glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="hackathon-icon-box purple"><i class="fa-brands fa-google"></i></div>
+                  <span class="hackathon-badge font-monospace">Google</span>
+                </div>
+                <h5 class="hackathon-name">Google Girl India Hackathon</h5>
+                <p class="hackathon-desc text-muted fs-7 mt-2 mb-0">
+                  Collaborated on solving optimization problems under strict deadlines, demonstrating strong algorithm logic and team alignment.
+                </p>
+              </div>
+              <div class="hackathon-status mt-3 pt-3 border-top border-secondary-subtle text-muted fs-7">
+                <i class="fa-regular fa-calendar me-1"></i> National Candidate
+              </div>
+            </div>
+          </div>
+          
+          <!-- Hackathon 3 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="hackathon-card glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="hackathon-icon-box cyan"><i class="fa-solid fa-microchip"></i></div>
+                  <span class="hackathon-badge font-monospace">SAWIT</span>
+                </div>
+                <h5 class="hackathon-name">SAWIT Hackathon</h5>
+                <p class="hackathon-desc text-muted fs-7 mt-2 mb-0">
+                  Collaborated to craft a viable project addressal utilizing web tech, showing fast prototyping capabilities.
+                </p>
+              </div>
+              <div class="hackathon-status mt-3 pt-3 border-top border-secondary-subtle text-muted fs-7">
+                <i class="fa-regular fa-calendar me-1"></i> Participant
+              </div>
+            </div>
+          </div>
+          
+          <!-- Hackathon 4 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="hackathon-card glass-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="hackathon-icon-box yellow"><i class="fa-solid fa-bolt"></i></div>
+                  <span class="hackathon-badge font-monospace">Spark</span>
+                </div>
+                <h5 class="hackathon-name">Code Spark India</h5>
+                <p class="hackathon-desc text-muted fs-7 mt-2 mb-0">
+                  Engaged in national speed-coding challenges, solving multiple complex data structure hurdles within short timeframes.
+                </p>
+              </div>
+              <div class="hackathon-status mt-3 pt-3 border-top border-secondary-subtle text-muted fs-7">
+                <i class="fa-regular fa-calendar me-1"></i> Top Tier Scorer
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: ACHIEVEMENTS -->
+    <section id="achievements" class="achievements-section py-100 position-relative">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Milestones</span>
+          <h2 class="section-title">Key Achievements</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <div class="row g-4 justify-content-center">
+          <!-- Achievement 1 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="achievement-highlight-card glass-card text-center p-4">
+              <div class="achievement-icon-wrapper purple mb-3">
+                <i class="fa-solid fa-terminal"></i>
+              </div>
+              <h4 class="achievement-num font-monospace mb-1">100+</h4>
+              <h6 class="achievement-title text-light mb-2">Problems Solved</h6>
+              <p class="achievement-desc text-muted fs-7 mb-0">Solved over 100 challenging algorithmic puzzles on GeeksforGeeks.</p>
+            </div>
+          </div>
+          
+          <!-- Achievement 2 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="achievement-highlight-card glass-card text-center p-4">
+              <div class="achievement-icon-wrapper cyan mb-3">
+                <i class="fa-brands fa-aws"></i>
+              </div>
+              <h4 class="achievement-num font-monospace mb-1">Cloud</h4>
+              <h6 class="achievement-title text-light mb-2">AWS Certified</h6>
+              <p class="achievement-desc text-muted fs-7 mb-0">Officially verified cloud foundations practitioner (CCP validation).</p>
+            </div>
+          </div>
+          
+          <!-- Achievement 3 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="achievement-highlight-card glass-card text-center p-4">
+              <div class="achievement-icon-wrapper pink mb-3">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h4 class="achievement-num font-monospace mb-1">DSA</h4>
+              <h6 class="achievement-title text-light mb-2">Active Learner</h6>
+              <p class="achievement-desc text-muted fs-7 mb-0">Consistently practice complex data structures and code optimizations daily.</p>
+            </div>
+          </div>
+          
+          <!-- Achievement 4 -->
+          <div class="col-md-6 col-lg-3 scroll-reveal">
+            <div class="achievement-highlight-card glass-card text-center p-4">
+              <div class="achievement-icon-wrapper orange mb-3">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <h4 class="achievement-num font-monospace mb-1">Hackathons</h4>
+              <h6 class="achievement-title text-light mb-2">Active Competitor</h6>
+              <p class="achievement-desc text-muted fs-7 mb-0">Represented institution in multiple national hackathons and developer labs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: CONTACT -->
+    <section id="contact" class="contact-section py-100 bg-black-opacity position-relative">
+      <div class="container">
+        <div class="section-title-wrapper mb-5 text-center">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Contact Information</h2>
+          <div class="section-title-bar mx-auto"></div>
+        </div>
+        
+        <div class="row g-5">
+          <!-- Info Column -->
+          <div class="col-lg-5 scroll-reveal">
+            <div class="contact-info-card glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="info-card-title mb-4">Let's talk about opportunities!</h4>
+                <p class="info-card-desc text-muted mb-5">
+                  I am actively seeking software engineering internships, graduate engineering roles, and full-stack development opportunities. If you have a query or want to discuss a project, feel free to drop a message or reach out on my profiles!
+                </p>
+                
+                <div class="contact-details-list">
+                  <!-- Email Detail -->
+                  <div class="contact-detail-item d-flex align-items-center mb-4">
+                    <div class="detail-icon-box purple"><i class="fa-regular fa-envelope"></i></div>
+                    <div class="ms-3">
+                      <span class="detail-label text-muted d-block fs-7">Email Me</span>
+                      <a href="mailto:sunkisalamythili2379@gmail.com" class="detail-value" id="contact-email">sunkisalamythili2379@gmail.com</a>
+                    </div>
+                  </div>
+                  <!-- Location Detail -->
+                  <div class="contact-detail-item d-flex align-items-center mb-4">
+                    <div class="detail-icon-box cyan"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="ms-3">
+                      <span class="detail-label text-muted d-block fs-7">Based in</span>
+                      <span class="detail-value text-white">Andhra Pradesh, India</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="footer-social-section pt-4 border-top border-secondary-subtle">
+                <span class="text-uppercase text-tracking text-muted fs-7 d-block mb-3">Find me on professional hubs:</span>
+                <div class="d-flex gap-3">
+                  <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="social-icon-btn github" id="social-github-footer" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                  <a href="https://www.linkedin.com/in/sunkisala-mythili-8579592a3" target="_blank" rel="noopener noreferrer" class="social-icon-btn linkedin" id="social-linkedin-footer" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                  <a href="https://www.geeksforgeeks.org/user/sunkisalamyw4vl" target="_blank" rel="noopener noreferrer" class="social-icon-btn geeksforgeeks" id="social-gfg-footer" title="GeeksforGeeks">
+                    <i class="fa-solid fa-code"></i>
+                  </a>
+                  <a href="mailto:sunkisalamythili2379@gmail.com" class="social-icon-btn email" id="social-email-footer" title="Email">
+                    <i class="fa-regular fa-envelope"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Contact Form Column -->
+          <div class="col-lg-7 scroll-reveal">
+            <div class="contact-form-card glass-card p-4 p-md-5">
+              <h4 class="form-card-title mb-4">Send a Message</h4>
+              
+              <form id="contactForm" novalidate>
+                <div class="row g-4">
+                  <!-- Name Input -->
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <input type="text" id="form-name" class="form-input-custom" placeholder=" " required>
+                      <label for="form-name" class="form-label-custom">Your Name</label>
+                      <div class="invalid-feedback-custom">Please enter your name</div>
+                    </div>
+                  </div>
+                  <!-- Email Input -->
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <input type="email" id="form-email" class="form-input-custom" placeholder=" " required>
+                      <label for="form-email" class="form-label-custom">Your Email</label>
+                      <div class="invalid-feedback-custom">Please enter a valid email address</div>
+                    </div>
+                  </div>
+                  <!-- Subject Input -->
+                  <div class="col-12">
+                    <div class="form-group-custom">
+                      <input type="text" id="form-subject" class="form-input-custom" placeholder=" " required>
+                      <label for="form-subject" class="form-label-custom">Subject</label>
+                      <div class="invalid-feedback-custom">Please enter a subject</div>
+                    </div>
+                  </div>
+                  <!-- Message Input -->
+                  <div class="col-12">
+                    <div class="form-group-custom">
+                      <textarea id="form-message" class="form-input-custom text-area-custom" placeholder=" " rows="5" required></textarea>
+                      <label for="form-message" class="form-label-custom">Message</label>
+                      <div class="invalid-feedback-custom">Please write a message</div>
+                    </div>
+                  </div>
+                  <!-- Submit Button -->
+                  <div class="col-12 text-end">
+                    <button type="submit" class="btn btn-premium-primary w-100 py-3" id="btn-submit-form">
+                      <span class="btn-text"><i class="fa-solid fa-paper-plane me-2"></i>Send Message</span>
+                      <span class="btn-spinner d-none"><i class="fa-solid fa-circle-notch fa-spin me-2"></i>Sending...</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer py-4 bg-darker-custom border-top border-secondary-subtle">
+    <div class="container">
+      <div class="row align-items-center g-3 text-center text-md-start">
+        <div class="col-md-6">
+          <p class="mb-0 text-muted fs-7">
+            &copy; 2026 Sunkisala Mythili. All rights reserved.
+          </p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-0 text-muted fs-7">
+            Designed for Impact &amp; Recruiters. Built with <i class="fa-solid fa-heart text-danger"></i> &amp; Vanilla JS
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Notification Toast (Simulation Success) -->
+  <div class="toast-custom" id="toastSuccess" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-custom-icon"><i class="fa-solid fa-circle-check"></i></div>
+    <div class="toast-custom-body">
+      <strong class="d-block mb-1">Message Sent Successfully!</strong>
+      <span class="text-muted fs-7">Thank you, Sunkisala Mythili will get back to you shortly.</span>
+    </div>
+    <button type="button" class="toast-custom-close-btn" id="btn-toast-close" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- Floating Social Dock -->
+  <div class="floating-social-dock animate-fade-in">
+    <a href="https://github.com/Sunkisala-2379" target="_blank" rel="noopener noreferrer" class="dock-link github" title="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/sunkisala-mythili-8579592a3" target="_blank" rel="noopener noreferrer" class="dock-link linkedin" title="LinkedIn">
+      <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+    <a href="https://www.geeksforgeeks.org/user/sunkisalamyw4vl" target="_blank" rel="noopener noreferrer" class="dock-link geeksforgeeks" title="GeeksforGeeks">
+      <i class="fa-solid fa-code"></i>
+    </a>
+    <a href="mailto:sunkisalamythili2379@gmail.com" class="dock-link email" title="Email">
+      <i class="fa-regular fa-envelope"></i>
+    </a>
+  </div>
+
+  <!-- Bootstrap 5 Bundle JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
